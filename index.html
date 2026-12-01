@@ -1,0 +1,904 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vitrine48 | 5 anúncios em vídeo em 48 horas</title>
+<meta name="description" content="Cinco anúncios verticais em vídeo, feitos com IA e rotulados, para lojas locais. Entrega em 48 horas, preço fixo. Campanha de Natal e Ano Novo 2026.">
+<style>
+:root{
+  --bg:#faf5ee; --bg2:#f2e9dc; --card:#fffdf9; --ink:#1f1a15; --muted:#5b5249;
+  --line:#e0d3c1; --accent:#b4430c; --accent-ink:#ffffff; --accent-soft:#f6e3d6;
+  --ok:#2f6b3a; --radius:10px;
+  --font:"Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:17px;line-height:1.55;overflow-x:hidden}
+img,svg{max-width:100%}
+a{color:var(--accent)}
+:focus-visible{outline:3px solid var(--ink);outline-offset:2px;border-radius:4px}
+.wrap{width:100%;max-width:1040px;margin:0 auto;padding:0 18px}
+h1,h2,h3{line-height:1.12;letter-spacing:-.02em;margin:0 0 .5em;font-weight:800}
+h1{font-size:clamp(2.1rem,8.5vw,3.9rem)}
+h2{font-size:clamp(1.6rem,5.5vw,2.4rem)}
+h3{font-size:1.15rem}
+p{margin:0 0 1em}
+.eyebrow{display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent);margin-bottom:.8rem}
+.muted{color:var(--muted)}
+section{padding:56px 0}
+.alt{background:var(--bg2)}
+
+/* topo */
+.top{border-bottom:1px solid var(--line);background:var(--bg)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:60px;flex-wrap:wrap}
+.logo{font-weight:900;font-size:1.25rem;letter-spacing:-.03em;text-decoration:none;color:var(--ink)}
+.logo span{color:var(--accent)}
+.top nav{display:flex;gap:16px;font-size:.95rem;flex-wrap:wrap}
+.top nav a{color:var(--ink);text-decoration:none;font-weight:600;padding:8px 0}
+.top nav a:hover{color:var(--accent)}
+
+/* botões */
+.btn{display:inline-block;background:var(--accent);color:var(--accent-ink);font:inherit;font-weight:700;border:2px solid var(--accent);border-radius:var(--radius);padding:14px 22px;text-decoration:none;cursor:pointer;min-height:48px;text-align:center}
+.btn:hover{background:#9a3809;border-color:#9a3809}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:#fff}
+.btn.small{padding:9px 14px;min-height:40px;font-size:.92rem}
+.btn[disabled]{opacity:.55;cursor:not-allowed}
+
+/* hero */
+.hero{padding:44px 0 56px}
+.hero p.lead{font-size:1.2rem;max-width:36rem;color:var(--muted)}
+.hero .actions{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0 8px}
+.badges{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px;padding:0;list-style:none}
+.badges li{border:1px solid var(--line);background:var(--card);padding:6px 12px;border-radius:99px;font-size:.88rem;font-weight:600}
+.badges li strong{color:var(--accent)}
+.hero-grid{display:grid;gap:32px}
+.mock{border:2px solid var(--ink);border-radius:18px;background:var(--card);padding:14px;max-width:260px;margin:0 auto;aspect-ratio:9/16;display:flex;flex-direction:column;justify-content:space-between;box-shadow:8px 8px 0 var(--accent)}
+.mock .tag{align-self:flex-start;font-size:.7rem;font-weight:800;border:1.5px solid var(--ink);padding:2px 8px;border-radius:4px;letter-spacing:.05em}
+.mock .frame{flex:1;margin:10px 0;background:repeating-linear-gradient(45deg,var(--bg2),var(--bg2) 10px,var(--bg) 10px,var(--bg) 20px);border-radius:8px;display:flex;align-items:center;justify-content:center;font-weight:800;color:var(--muted);text-align:center;padding:10px}
+.mock .cap{font-weight:800;font-size:.95rem;line-height:1.25}
+@media (min-width:820px){.hero-grid{grid-template-columns:1.4fr .8fr;align-items:center}}
+
+/* passos */
+.demos{display:grid;gap:16px;margin-top:28px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.demo{margin:0;min-width:0}
+.demo .frame{position:relative;border:2px solid var(--ink);border-radius:18px;overflow:hidden;background:#000;aspect-ratio:9/16;max-width:320px;margin:0 auto}
+.demo video{display:block;width:100%;height:100%;object-fit:cover}
+.demo .ia-tag{position:absolute;top:10px;left:10px;background:rgba(20,14,8,.78);color:#fff;font-size:.72rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:4px 9px;border-radius:4px;pointer-events:none}
+.demo figcaption{margin-top:10px;text-align:center;font-weight:700}
+.demo figcaption span{display:block;font-weight:400;font-size:.9rem;color:var(--muted)}
+#precos{border-top:1px solid var(--line)}
+.steps{display:grid;gap:16px;list-style:none;margin:28px 0 0;padding:0;counter-reset:s}
+.steps li{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px;counter-increment:s}
+.steps li::before{content:"0" counter(s);display:block;font-weight:900;font-size:1.9rem;color:var(--accent);letter-spacing:-.04em}
+@media (min-width:760px){.steps{grid-template-columns:repeat(3,1fr)}}
+
+/* preços */
+.plans{display:grid;gap:16px;margin-top:28px}
+.plan{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px;display:flex;flex-direction:column}
+.plan.featured{border:2px solid var(--accent);position:relative}
+.plan .flag{position:absolute;top:-13px;left:18px;background:var(--accent);color:#fff;font-size:.75rem;font-weight:800;padding:3px 10px;border-radius:4px;letter-spacing:.05em}
+.plan .price{font-size:2.3rem;font-weight:900;letter-spacing:-.04em;line-height:1.1;margin:.2em 0}
+.plan .price small{font-size:.95rem;font-weight:600;color:var(--muted);letter-spacing:0}
+.plan ul{padding-left:1.1em;margin:.6em 0 1.2em;flex:1}
+.plan li{margin-bottom:.35em}
+.guarantee{margin-top:22px;border-left:4px solid var(--accent);padding:10px 16px;background:var(--card);font-weight:600}
+@media (min-width:860px){.plans{grid-template-columns:repeat(3,1fr)}}
+
+/* briefing */
+.brief-grid{display:grid;gap:28px;margin-top:24px}
+form.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+.field{margin-bottom:16px}
+label{display:block;font-weight:700;font-size:.95rem;margin-bottom:5px}
+label .opt{font-weight:500;color:var(--muted)}
+input,select,textarea{width:100%;font:inherit;color:var(--ink);background:#fff;border:1.5px solid #8c7f70;border-radius:8px;padding:11px 12px;min-height:46px}
+textarea{min-height:76px;resize:vertical}
+input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--accent);outline-offset:1px}
+.row2{display:grid;gap:0 14px}
+@media (min-width:560px){.row2{grid-template-columns:1fr 1fr}}
+.hint{font-size:.85rem;color:var(--muted);margin-top:4px}
+@media (min-width:980px){.brief-grid{grid-template-columns:420px 1fr;align-items:start}}
+
+#resultado{min-width:0}
+.empty{border:2px dashed var(--line);border-radius:var(--radius);padding:28px 20px;color:var(--muted);text-align:center}
+.toolbar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:16px;align-items:center}
+.status{font-size:.92rem;font-weight:600;color:var(--ok);min-height:1.4em}
+.script{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px;margin-bottom:16px;min-width:0}
+.script header{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+.script h3{margin:0}
+.chip{display:inline-block;font-size:.75rem;font-weight:800;letter-spacing:.04em;border:1.5px solid var(--ink);border-radius:4px;padding:2px 8px;white-space:nowrap}
+.chip.ia{background:var(--accent-soft);border-color:var(--accent);color:#7a2d05}
+.hook{background:var(--accent-soft);border-radius:8px;padding:12px 14px;margin-bottom:12px}
+.hook b,.scene b,.cta b,.caption b{display:block;font-size:.75rem;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin-bottom:2px}
+.scene{border-left:3px solid var(--accent);padding:4px 0 4px 12px;margin-bottom:12px;overflow-wrap:anywhere}
+.scene .vis{color:var(--muted);font-size:.93rem}
+.cta{background:var(--ink);color:#fff;border-radius:8px;padding:12px 14px;margin-bottom:12px}
+.cta b{color:#d9c9b5}
+.caption{white-space:pre-line;font-size:.93rem;overflow-wrap:anywhere;margin-bottom:12px}
+.script p{margin:0}
+
+/* faq */
+details{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);margin-bottom:10px}
+summary{cursor:pointer;font-weight:700;padding:16px 18px;min-height:48px}
+details p{padding:0 18px 16px;margin:0;color:var(--muted)}
+
+footer{background:var(--ink);color:#e9dfd1;padding:30px 0 40px;font-size:.92rem}
+footer a{color:#f0b48f}
+.proto{display:inline-block;border:1.5px solid #f0b48f;color:#f6c9ad;border-radius:6px;padding:6px 12px;font-weight:700;margin-bottom:12px}
+.sr{position:absolute;left:-9999px}
+</style>
+</head>
+<body>
+<a class="sr" href="#briefing">Ir para o briefing</a>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="index.html">Vitrine<span>48</span></a>
+    <nav aria-label="Principal">
+      <a href="#como">Como funciona</a>
+      <a href="#exemplos">Exemplos</a>
+      <a href="#precos">Preços</a>
+      <a href="#briefing">Briefing</a>
+      <a href="#faq">Dúvidas</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Campanha de Natal e Ano Novo 2026</span>
+      <h1>5 anúncios em vídeo para a sua loja. Prontos em 48 horas.</h1>
+      <p class="lead">Vídeos verticais de 15 a 30 segundos para Reels, TikTok e Status do WhatsApp. Preço fixo, mais rápido e mais barato do que contratar um criador de conteúdo (UGC). Tudo feito com IA e sempre rotulado como tal.</p>
+      <div class="actions">
+        <a class="btn" href="#briefing" data-cta="hero">Quero a minha amostra grátis</a>
+        <a class="btn ghost" href="#precos">Ver preços</a>
+      </div>
+      <ul class="badges">
+        <li><strong>48h</strong> ou devolvemos o dinheiro</li>
+        <li><strong>€ 79</strong> pelos 5 vídeos</li>
+        <li>Apresentador IA <strong>declarado</strong></li>
+      </ul>
+    </div>
+    <div aria-hidden="true">
+      <div class="mock">
+        <span class="tag">FEITO COM IA</span>
+        <div class="frame">O seu produto em vídeo 9:16</div>
+        <div class="cap">Oferta de Natal na sua loja. Toque no link.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="como" class="alt">
+  <div class="wrap">
+    <span class="eyebrow">Como funciona</span>
+    <h2>Do briefing ao vídeo em três passos</h2>
+    <ol class="steps">
+      <li><h3>Briefing em 3 minutos</h3><p class="muted">Preencha o formulário abaixo com loja, produto, o que a distingue e oferta. Sem gravar nada.</p></li>
+      <li><h3>Guiões aprovados</h3><p class="muted">Receba cinco guiões, um por ângulo de venda. Aprove ou peça ajustes antes de qualquer produção.</p></li>
+      <li><h3>5 vídeos em 48h</h3><p class="muted">Entregamos os cinco vídeos verticais prontos a publicar, com o rótulo de conteúdo feito com IA.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section id="exemplos">
+  <div class="wrap">
+    <span class="eyebrow">Exemplos</span>
+    <h2>Três anúncios feitos por nós</h2>
+    <p class="muted">Vídeos de demonstração de 10 segundos, gerados com IA a partir de uma descrição. Os produtos e as pessoas são fictícios.</p>
+    <div class="demos">
+      <figure class="demo">
+        <div class="frame">
+          <video src="demos/moda.mp4#t=0.1" controls muted loop playsinline preload="metadata" aria-label="Exemplo de anúncio: Moda"></video>
+          <span class="ia-tag">Feito com IA</span>
+        </div>
+        <figcaption>Moda<span>Camisola de lã numa boutique</span></figcaption>
+      </figure>
+      <figure class="demo">
+        <div class="frame">
+          <video src="demos/beleza.mp4#t=0.1" controls muted loop playsinline preload="metadata" aria-label="Exemplo de anúncio: Beleza"></video>
+          <span class="ia-tag">Feito com IA</span>
+        </div>
+        <figcaption>Beleza<span>Sérum natural</span></figcaption>
+      </figure>
+      <figure class="demo">
+        <div class="frame">
+          <video src="demos/animais.mp4#t=0.1" controls muted loop playsinline preload="metadata" aria-label="Exemplo de anúncio: Animais de estimação"></video>
+          <span class="ia-tag">Feito com IA</span>
+        </div>
+        <figcaption>Animais de estimação<span>Snacks naturais para cão</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="precos">
+  <div class="wrap">
+    <span class="eyebrow">Preços</span>
+    <h2>Três formas de começar</h2>
+    <div class="plans">
+      <article class="plan">
+        <h3>Amostra grátis</h3>
+        <div class="price">€ 0</div>
+        <ul>
+          <li>Guião do seu primeiro anúncio</li>
+          <li>Imagem de capa a partir de 1 foto do produto</li>
+          <li>Sem compromisso</li>
+        </ul>
+        <a class="btn ghost" href="#briefing" data-cta="preco_amostra">Pedir amostra</a>
+      </article>
+      <article class="plan featured">
+        <span class="flag">MAIS ESCOLHIDO</span>
+        <h3>Pack Vitrine</h3>
+        <div class="price">€ 79 <small>pagamento único</small></div>
+        <ul>
+          <li>5 vídeos 9:16 de 15 a 30s</li>
+          <li>Entrega em 48 horas</li>
+          <li>Um guião para cada ângulo de venda</li>
+          <li>Cerca de € 16 por vídeo</li>
+        </ul>
+        <a class="btn" href="#briefing" data-cta="preco_pack">Quero o Pack</a>
+      </article>
+      <article class="plan">
+        <h3>Vitrine Contínua</h3>
+        <div class="price">€ 239 <small>por mês</small></div>
+        <ul>
+          <li>20 vídeos por mês</li>
+          <li>1 revisão por vídeo</li>
+          <li>Ideal para lojas que publicam toda a semana</li>
+        </ul>
+        <a class="btn ghost" href="#briefing" data-cta="preco_plano">Quero o plano</a>
+      </article>
+    </div>
+    <p class="guarantee">Garantia: se não entregarmos em 48 horas, devolvemos o seu dinheiro.</p>
+  </div>
+</section>
+
+<section id="briefing" class="alt">
+  <div class="wrap">
+    <span class="eyebrow">Gerador de briefing</span>
+    <h2>Veja os seus 5 guiões agora, no browser</h2>
+    <p class="muted">Preencha os dados da loja. Os guiões são montados aqui mesmo, sem enviar nada para nenhum servidor. Depois, copie, transfira ou envie o briefing pelo WhatsApp.</p>
+    <div class="brief-grid">
+      <form id="form" class="card" novalidate>
+        <div class="field">
+          <label for="loja">Nome da loja</label>
+          <input id="loja" name="loja" type="text" required maxlength="60" autocomplete="organization" placeholder="Ex.: Casa Aurora">
+        </div>
+        <div class="field">
+          <label for="tipo">Tipo de negócio</label>
+          <select id="tipo" name="tipo" required>
+            <option value="moda">Moda</option>
+            <option value="beleza">Beleza</option>
+            <option value="alimentacao">Alimentação</option>
+            <option value="pet">Animais de estimação</option>
+            <option value="casa">Casa e decoração</option>
+            <option value="eletronicos">Eletrónicos</option>
+            <option value="servicos">Serviços</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="produto">Produto principal</label>
+          <input id="produto" name="produto" type="text" required maxlength="80" placeholder="Ex.: vestido midi de linho">
+        </div>
+        <div class="row2">
+          <div class="field">
+            <label for="preco">Preço <span class="opt">(opcional)</span></label>
+            <input id="preco" name="preco" type="text" inputmode="decimal" maxlength="20" placeholder="Ex.: 189,90">
+          </div>
+          <div class="field">
+            <label for="tom">Tom do vídeo</label>
+            <select id="tom" name="tom" required>
+              <option value="divertido">Divertido</option>
+              <option value="premium">Premium</option>
+              <option value="direto">Direto</option>
+              <option value="emocional">Emocional</option>
+            </select>
+          </div>
+        </div>
+        <div class="field">
+          <label for="dif">O que o distingue</label>
+          <textarea id="dif" name="dif" maxlength="140" placeholder="Ex.: feito à mão, entrega no próprio dia"></textarea>
+        </div>
+        <div class="field">
+          <label for="oferta">Oferta ou promoção</label>
+          <input id="oferta" name="oferta" type="text" maxlength="80" placeholder="Ex.: 20% de desconto até 24/12">
+        </div>
+        <div class="field">
+          <label for="canal">Canal</label>
+          <select id="canal" name="canal" required>
+            <option value="reels">Instagram Reels</option>
+            <option value="tiktok">TikTok</option>
+            <option value="whatsapp">WhatsApp Status</option>
+          </select>
+        </div>
+        <button class="btn" type="submit" style="width:100%">Gerar os meus 5 guiões</button>
+        <p class="hint">Todos os vídeos levam o rótulo "feito com IA". Não criamos depoimentos de clientes.</p>
+      </form>
+
+      <div id="resultado" aria-live="polite">
+        <div class="empty" id="vazio">Os cinco guiões aparecem aqui depois de gerar o briefing.</div>
+        <div id="saida" hidden>
+          <div class="toolbar">
+            <button class="btn small ghost" type="button" id="btn-baixar">Transferir tudo (.txt)</button>
+            <button class="btn small" type="button" id="btn-wa">Enviar briefing por WhatsApp</button>
+            <span class="status" id="status" role="status"></span>
+          </div>
+          <div id="cartoes"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <span class="eyebrow">Dúvidas</span>
+    <h2>Perguntas frequentes</h2>
+    <details>
+      <summary>Os vídeos são feitos com IA?</summary>
+      <p>Sim, e isso aparece no próprio vídeo. O apresentador é um avatar de IA declarado, com o rótulo "feito com IA". Não inventamos depoimentos de clientes.</p>
+    </details>
+    <details>
+      <summary>Tenho de gravar alguma coisa?</summary>
+      <p>Não. Basta uma foto do produto e o briefing. A amostra grátis sai de uma única foto.</p>
+    </details>
+    <details>
+      <summary>Quais são os direitos de uso dos vídeos?</summary>
+      <p>Os vídeos entregues são seus para utilizar nos canais da sua loja, em anúncios e redes sociais. Os termos completos serão enviados juntamente com a proposta, antes do pagamento.</p>
+    </details>
+    <details>
+      <summary>E se quiser alterar alguma coisa?</summary>
+      <p>Os guiões são aprovados por si antes da produção. No Plano Vitrine Contínua, cada vídeo inclui 1 revisão.</p>
+    </details>
+    <details>
+      <summary>E se se atrasarem?</summary>
+      <p>Se a entrega passar de 48 horas, devolvemos o dinheiro.</p>
+    </details>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="proto">Protótipo — pagamentos e envio ainda não ligados</p>
+    <p>Vitrine48. Anúncios em vídeo feitos com IA, sempre rotulados.</p>
+  </div>
+</footer>
+
+<script>
+/* =========================================================
+   GERADOR DE GUIÕES (puro, sem DOM) — testável em Node
+   ========================================================= */
+var BIZ = {
+  moda: {
+    dor: "dúvida sobre o que vestir na consoada",
+    beneficio: "valoriza o seu estilo sem esforço",
+    escassez: "últimas peças do tamanho certo",
+    presenteQuem: "quem ama se vestir bem",
+    vProblema: "Pessoa diante do roupeiro aberto, peças espalhadas na cama, expressão de dúvida.",
+    vDemo: "Close no tecido e no caimento; modelo IA a rodar e a caminhar com a peça.",
+    demoFala: "O caimento, o tecido e cada costura aparecem em movimento.",
+    vPresente: "Peça a ser dobrada numa caixa com laço e cartão escrito à mão.",
+    vHistoria: "Bancada de corte e costura, cabideiros organizados, etiqueta da loja em destaque.",
+    histFala: "começou com poucas peças e muito gosto por moda",
+    tags: ["#moda", "#lookdodia", "#modaportuguesa"]
+  },
+  beleza: {
+    dor: "pele cansada depois de um ano corrido",
+    beneficio: "devolve brilho e cuidado à sua rotina",
+    escassez: "últimos kits em stock",
+    presenteQuem: "quem merece um momento de cuidado",
+    vProblema: "Rosto no espelho, mão a tocar na pele, luz fria de casa de banho.",
+    vDemo: "Aplicação em câmera lenta, textura do produto sobre a pele, resultado natural sem exageros.",
+    demoFala: "A textura, a aplicação e o acabamento aparecem de pertinho.",
+    vPresente: "Kit em caixa com fita dourada, mãos a entregar o presente.",
+    vHistoria: "Prateleira de produtos, balcão de atendimento, a dona a preparar encomendas.",
+    histFala: "nasceu do desejo de tornar o autocuidado acessível",
+    tags: ["#beleza", "#skincare", "#autocuidado"]
+  },
+  alimentacao: {
+    dor: "falta de tempo para cozinhar para a família toda",
+    beneficio: "chega quentinho e com sabor de comida feita em casa",
+    escassez: "últimas encomendas da semana",
+    presenteQuem: "quem adora uma mesa farta",
+    vProblema: "Cozinha desarrumada, tachos no lava-loiça, relógio a andar.",
+    vDemo: "Close na comida saindo do forno, vapor a subir, corte a mostrar o recheio.",
+    demoFala: "O ponto, o recheio e o vapor mostram que é fresquinho.",
+    vPresente: "Cesta ou caixa decorada com fita vermelha, mesa de Natal ao fundo.",
+    vHistoria: "Bancada com ingredientes, mãos a preparar, forno aceso.",
+    histFala: "começou na cozinha de casa, com receita de família",
+    tags: ["#gastronomia", "#sabordeportugal", "#consoada"]
+  },
+  pet: {
+    dor: "animal de estimação stressado com o barulho de fim de ano",
+    beneficio: "deixa o animal seguro, confortável e feliz",
+    escassez: "últimas unidades do tamanho certo",
+    presenteQuem: "quem trata o animal de estimação como um filho",
+    vProblema: "Cão escondido debaixo do sofá, olhar assustado, luzes e estouros ao fundo.",
+    vDemo: "Animal a usar o produto, close na reação, dono a sorrir.",
+    demoFala: "Dá para ver a reação do animal e o acabamento seguro de perto.",
+    vPresente: "Animal com gorro de Natal ao lado de uma caixa de presente.",
+    vHistoria: "Loja com prateleiras, animais a visitar o balcão, a fundadora com um animal ao colo.",
+    histFala: "nasceu do amor da fundadora pelos bichinhos",
+    tags: ["#animaisdeestimacao", "#petlovers", "#amoosmeusanimais"]
+  },
+  casa: {
+    dor: "casa sem clima de Natal",
+    beneficio: "transforma o ambiente em minutos",
+    escassez: "últimas peças da coleção",
+    presenteQuem: "quem acabou de montar a casa",
+    vProblema: "Sala sem graça, sofá liso, luz branca e fria.",
+    vDemo: "Antes e depois de um canto da casa, peça a ser posicionada, luz quente acesa.",
+    demoFala: "Em minutos, a peça muda a luz e o clima do ambiente.",
+    vPresente: "Peça embalada em papel kraft com ramo de pinheiro.",
+    vHistoria: "Showroom da loja, curadoria de peças, mãos a ajustar a decoração.",
+    histFala: "nasceu da paixão por transformar casas em lares",
+    tags: ["#decoracao", "#casa", "#natalemcasa"]
+  },
+  eletronicos: {
+    dor: "telemóvel a bloquear na hora da foto",
+    beneficio: "entrega desempenho sem complicação",
+    escassez: "últimas unidades em stock",
+    presenteQuem: "quem vive conectado",
+    vProblema: "Ecrã bloqueado, dedo a carregar no botão, ícone de carregamento a rodar.",
+    vDemo: "Produto ligado, ecrã em uso, teste rápido de velocidade e bateria.",
+    demoFala: "Ligou, funcionou: desempenho e bateria ao vivo, sem corte.",
+    vPresente: "Caixa do produto aberta com laço, pessoa surpresa ao ligar.",
+    vHistoria: "Bancada de testes, produtos conferidos um a um, atendimento no balcão.",
+    histFala: "começou por testar cada produto antes de vender",
+    tags: ["#tecnologia", "#gadgets", "#eletronicos"]
+  },
+  servicos: {
+    dor: "agenda cheia e nada resolvido antes do Ano Novo",
+    beneficio: "resolve com agilidade e sem dor de cabeça",
+    escassez: "últimas vagas da agenda de dezembro",
+    presenteQuem: "quem merece começar o ano com o problema resolvido",
+    vProblema: "Agenda cheia de pendências, relógio na parede, pessoa sobrecarregada.",
+    vDemo: "Profissional em ação, passos do serviço em sequência, resultado final mostrado.",
+    demoFala: "Veja o passo a passo e o resultado do serviço.",
+    vPresente: "Vale-presente impresso em cartão com laço.",
+    vHistoria: "Profissional a preparar as ferramentas, equipa reunida, espaço de trabalho organizado.",
+    histFala: "nasceu para tirar o peso das tarefas do dia a dia",
+    tags: ["#servicos", "#comerciolocal", "#empreendedorismo"]
+  }
+};
+
+var TOM = {
+  divertido: {
+    p1: "Conheces aquela situação?", p2: "Mas relaxa, há solução:", p3: "E o melhor:",
+    urg: "Corre, que é por tempo limitado!", fecho: "Vamos a isso?",
+    demoLead: "Olha só isso:",
+    agradece: "Obrigado por fazeres parte desta história. Vamos começar o Natal juntos!",
+    visTom: "Cortes rápidos, ritmo animado, textos grandes no ecrã.",
+    g: {
+      problema: "Para tudo! {Dor}? A {loja} chegou para salvar o dia.",
+      oferta: "Corre, que é só até acabar: {oferta} na {loja}!",
+      demo: "Olha só o que {produto} da {loja} faz. Vais ficar de boca aberta.",
+      presente: "Natal à porta e sem ideia de presente? Senta-te, que eu ajudo-te.",
+      historia: "Quer saber como a {loja} nasceu? Spoiler: começou bem pequenina."
+    },
+    c: {
+      problema: "Fala connosco e resolve isto hoje!",
+      oferta: "Garante o teu antes que acabe!",
+      demo: "Queres o teu? Vem à {loja}!",
+      presente: "Escolhe, embrulha e pronto: prenda resolvida!",
+      historia: "Vem conhecer a {loja} ao vivo!"
+    },
+    leg: {
+      problema: "{Dor}? A {loja} resolve! {Produto}, {ofertaFrase}.",
+      oferta: "Alerta de promoção na {loja}: {ofertaFrase}. Marca quem precisa de ver isto!",
+      demo: "{Produto} em ação! Gostou? Conta nos comentários.",
+      presente: "Dica de presente de Natal: {produto}. Já marcaste quem vai receber?",
+      historia: "A história da {loja} em poucos segundos. Valeu por estar aqui!"
+    }
+  },
+  premium: {
+    p1: "Todos conhecemos essa sensação.", p2: "Existe um caminho mais refinado:", p3: "Além disso:",
+    urg: "Disponível por tempo limitado.", fecho: "Uma escolha à altura.",
+    demoLead: "Observe cada detalhe.",
+    agradece: "Agradecemos por nos permitir fazer parte do seu Natal.",
+    visTom: "Planos lentos e estáveis, paleta sóbria, iluminação suave, tipografia fina.",
+    g: {
+      problema: "Chega de {dor}. A {loja} propõe outra experiência.",
+      oferta: "Uma condição reservada para o Natal: {oferta}.",
+      demo: "Cada detalhe de {produto} foi pensado. Veja de perto.",
+      presente: "Oferecer bem é um gesto de cuidado. Neste Natal, escolha {produto}.",
+      historia: "Por trás da {loja}, uma história de dedicação a cada detalhe."
+    },
+    c: {
+      problema: "Conheça a {loja} e eleve a sua experiência.",
+      oferta: "Reserve a sua condição de Natal na {loja}.",
+      demo: "Descubra {produto} na {loja}.",
+      presente: "Ofereça a elegância da {loja}.",
+      historia: "Conheça a {loja}."
+    },
+    leg: {
+      problema: "Uma nova forma de resolver {dor}. {Produto}, {ofertaFrase}.",
+      oferta: "Condição de Natal na {loja}: {ofertaFrase}. Por tempo limitado.",
+      demo: "Em detalhes: {produto}.",
+      presente: "Oferecer com intenção. {Produto}, {loja}.",
+      historia: "Nossa história, nossos detalhes. {loja}."
+    }
+  },
+  direto: {
+    p1: "Problema comum.", p2: "Solução:", p3: "Resultado:",
+    urg: "Prazo curto.", fecho: "Simples assim.",
+    demoLead: "Direto ao ponto:",
+    agradece: "Obrigado pela confiança. Fale connosco.",
+    visTom: "Cortes secos, texto grande no ecrã, sem enrolação, fundo limpo.",
+    g: {
+      problema: "{Dor}? {Produto} resolve. Na {loja}.",
+      oferta: "{Oferta}. Só neste Natal. Na {loja}.",
+      demo: "{Produto}: veja em 10 segundos como funciona.",
+      presente: "Presente de Natal resolvido: {produto}.",
+      historia: "A {loja} em 15 segundos: quem somos e por que existimos."
+    },
+    c: {
+      problema: "Peça agora.",
+      oferta: "Aproveite hoje.",
+      demo: "Peça o seu.",
+      presente: "Compre e ofereça.",
+      historia: "Fale com a {loja}."
+    },
+    leg: {
+      problema: "{Produto} resolve {dor}. {OfertaFrase}.",
+      oferta: "{OfertaFrase}. Só no Natal. {loja}.",
+      demo: "{Produto}. Como funciona, em 10 segundos.",
+      presente: "Presente de Natal: {produto}. {OfertaFrase}.",
+      historia: "Quem somos: {loja}."
+    }
+  },
+  emocional: {
+    p1: "Sabemos como isto pesa.", p2: "Por isso criamos algo feito com carinho:", p3: "E queremos que sinta:",
+    urg: "Por poucos dias, para aproveitar com quem ama.", fecho: "Pensado para si.",
+    demoLead: "Sinta a diferença:",
+    agradece: "Cada pedido leva um pedaço da nossa história. Obrigado por estar connosco.",
+    visTom: "Luz quente, close em mãos e sorrisos, música suave, câmera lenta.",
+    g: {
+      problema: "Já se sentiu assim: {dor}? Nós entendemos.",
+      oferta: "Neste fim de ano, queremos que celebre junto de quem ama: {oferta}.",
+      demo: "Quando usa {produto}, sente a diferença. E quem está consigo também.",
+      presente: "O melhor presente de Natal é aquele que diz: pensei em si.",
+      historia: "A {loja} nasceu de um sonho. Hoje, faz parte do Natal de muita gente."
+    },
+    c: {
+      problema: "Cuide de si com a {loja}.",
+      oferta: "Celebre junto de quem ama. Aproveite.",
+      demo: "Sinta por si. Fale com a {loja}.",
+      presente: "Ofereça com carinho. Fale com a {loja}.",
+      historia: "Venha fazer parte desta história."
+    },
+    leg: {
+      problema: "Porque merece mais do que {dor}. {Produto}, {ofertaFrase}.",
+      oferta: "Neste fim de ano, o melhor é estar junto. {ofertaFrase}.",
+      demo: "Há coisas que só se entendem quando se sentem. {Produto}.",
+      presente: "Um presente que diz: pensei em si. {Produto}.",
+      historia: "Obrigado por fazer parte da história da {loja}."
+    }
+  }
+};
+
+var CANAL = {
+  reels: { nome: "Instagram Reels", cta: "Toque no link da bio.", tags: ["#reels", "#instagram", "#lojasportuguesas"], temTags: true },
+  tiktok: { nome: "TikTok", cta: "Link no perfil.", tags: ["#tiktokportugal", "#fyp"], temTags: true },
+  whatsapp: { nome: "WhatsApp Status", cta: "Responda a este status ou fale connosco no WhatsApp.", tags: [], temTags: false }
+};
+
+var ANGULOS = [
+  { id: "problema", titulo: "Problema → Solução" },
+  { id: "oferta", titulo: "Oferta relâmpago" },
+  { id: "demo", titulo: "Demonstração do produto" },
+  { id: "presente", titulo: "Presente de Natal" },
+  { id: "historia", titulo: "Bastidores / História da loja" }
+];
+
+function cap1(s) { return s ? s.charAt(0).toUpperCase() + s.slice(1) : s; }
+
+/* Substitui {chave}; {Chave} devolve com a primeira letra maiúscula. */
+function fill(str, v) {
+  return String(str).replace(/\{(\w+)\}/g, function (m, k) {
+    if (Object.prototype.hasOwnProperty.call(v, k)) return v[k];
+    var lk = k.charAt(0).toLowerCase() + k.slice(1);
+    if (lk !== k && Object.prototype.hasOwnProperty.call(v, lk)) return cap1(v[lk]);
+    return m;
+  });
+}
+
+function formatPreco(p) {
+  p = (p || "").trim();
+  if (!p) return "";
+  return /^\d/.test(p) ? "€ " + p : p;
+}
+
+function limpar(s) { return (s || "").replace(/\s+/g, " ").trim(); }
+
+function gerarRoteiros(d) {
+  var b = BIZ[d.tipo] || BIZ.moda;
+  var t = TOM[d.tom] || TOM.direto;
+  var c = CANAL[d.canal] || CANAL.reels;
+  var preco = formatPreco(d.preco);
+  var oferta = limpar(d.oferta) || "condição especial de Natal";
+  var dif = limpar(d.dif);
+  var v = {
+    loja: limpar(d.loja) || "sua loja",
+    produto: limpar(d.produto) || "nosso produto",
+    dor: b.dor, beneficio: b.beneficio, escassez: b.escassez,
+    presenteQuem: b.presenteQuem, histFala: b.histFala,
+    dif: dif || b.beneficio,
+    oferta: oferta,
+    precoFrase: preco ? "por apenas " + preco : "com condição especial",
+    p1: t.p1, p2: t.p2, p3: t.p3, urg: t.urg, fecho: t.fecho,
+    demoLead: t.demoLead, agradece: t.agradece
+  };
+  v.ofertaFrase = oferta + (preco ? ", " + v.precoFrase : "");
+  var tags = b.tags.concat(["#natal2026", "#anonovo", "#comerciolocal", "#feitoemportugal"]).concat(c.tags);
+
+  function monta(id, titulo, cenas) {
+    var ghook = fill(t.g[id], v);
+    var cta = fill(t.c[id], v) + " " + c.cta;
+    var legenda = fill(t.leg[id], v);
+    if (c.temTags) legenda += "\n" + tags.join(" ");
+    legenda += "\nVídeo feito com IA.";
+    return {
+      id: id,
+      titulo: titulo,
+      canal: c.nome,
+      duracao: id === "oferta" || id === "demo" ? "15 a 20s" : "20 a 30s",
+      estilo: t.visTom,
+      gancho: { tempo: "0-3s", texto: ghook, visual: gancoVisual(id, b, v) },
+      cenas: cenas.map(function (x, i) {
+        return { tempo: ["3-10s", "10-18s", "18-25s"][i], narracao: fill(x[0], v), visual: x[1] };
+      }),
+      cta: { tempo: "25-30s", texto: cta, visual: "Logo da " + v.loja + " e botão de ação no ecrã. Selo fixo no canto: Feito com IA." },
+      legenda: legenda,
+      rotulo: "Rótulo obrigatório no vídeo: Feito com IA."
+    };
+  }
+
+  function gancoVisual(id, bb, vv) {
+    var m = {
+      problema: bb.vProblema,
+      oferta: "Texto gigante com a oferta no ecrã, " + (preco ? "preço " + preco + " em destaque, " : "") + "contagem decrescente.",
+      demo: "Plano fechado do produto em uso. " + bb.vDemo,
+      presente: "Caixa de presente a ser aberta, luzes de Natal desfocadas ao fundo.",
+      historia: bb.vHistoria
+    };
+    return m[id];
+  }
+
+  var out = [];
+
+  out.push(monta("problema", ANGULOS[0].titulo, [
+    ["{p1} {Dor}.", b.vProblema],
+    ["{p2} {produto}, da {loja}: {dif}.", b.vDemo],
+    ["{p3} {ofertaFrase}. {fecho}", "Produto em destaque, preço e oferta em letras grandes, avatar IA a apontar para o ecrã."]
+  ]));
+
+  out.push(monta("oferta", ANGULOS[1].titulo, [
+    ["{oferta}. {precoFrase} em {produto}.", "Produto a rodar sobre fundo de cor sólida, selo de oferta animado."],
+    ["{demoLead} {dif}.", "Três cortes rápidos do produto, cada um com uma palavra do que o distingue no ecrã."],
+    ["{urg} " + cap1(b.escassez) + ".", "Contador decrescente a ocupar o terço inferior do ecrã, aviso de stock ou de agenda."]
+  ]));
+
+  out.push(monta("demo", ANGULOS[2].titulo, [
+    ["{demoLead} " + b.demoFala, b.vDemo],
+    ["O que distingue {produto}: {dif}.", "Legenda animada com o que distingue o produto; zoom lento no detalhe que mais importa."],
+    ["Resultado: {produto} {beneficio}. {fecho}", "Plano aberto com o produto em uso e o avatar IA a apresentar o resultado."]
+  ]));
+
+  out.push(monta("presente", ANGULOS[3].titulo, [
+    ["Para {presenteQuem}, {produto} é um presente que faz sentido de verdade.", b.vPresente],
+    [(dif ? "{Dif}. E {beneficio}." : "{Beneficio}."), "Produto no cenário de Natal, close nos detalhes, luzes quentes ao fundo."],
+    ["{OfertaFrase}. Encomende com antecedência para chegar antes do Natal.", "Cartão de presente no ecrã com o prazo de encomenda e a oferta."]
+  ]));
+
+  out.push(monta("historia", ANGULOS[4].titulo, [
+    ["A {loja} " + b.histFala + ".", b.vHistoria],
+    ["Hoje, cada {produto} passa pelas nossas mãos. O que nos diferencia: {dif}.", "Mãos da equipa a trabalhar no produto, planos de detalhe, ambiente real da loja."],
+    ["{agradece}", "Fachada ou logo da loja, avatar IA a agradecer, selo Feito com IA no canto."]
+  ]));
+
+  return out;
+}
+
+function roteiroParaTexto(r, n) {
+  var l = [];
+  l.push("GUIÃO " + n + " - " + r.titulo + " (" + r.canal + ", " + r.duracao + ")");
+  l.push("Estilo visual: " + r.estilo);
+  l.push("");
+  l.push("GANCHO (" + r.gancho.tempo + ")");
+  l.push("Fala: " + r.gancho.texto);
+  l.push("Visual: " + r.gancho.visual);
+  r.cenas.forEach(function (c, i) {
+    l.push("");
+    l.push("CENA " + (i + 1) + " (" + c.tempo + ")");
+    l.push("Narração: " + c.narracao);
+    l.push("Visual: " + c.visual);
+  });
+  l.push("");
+  l.push("CTA FINAL (" + r.cta.tempo + ")");
+  l.push("Fala: " + r.cta.texto);
+  l.push("Visual: " + r.cta.visual);
+  l.push("");
+  l.push("LEGENDA SUGERIDA");
+  l.push(r.legenda);
+  l.push("");
+  l.push(r.rotulo);
+  return l.join("\n");
+}
+
+function resumoWhatsApp(d) {
+  var tipoNome = { moda: "Moda", beleza: "Beleza", alimentacao: "Alimentação", pet: "Animais de estimação", casa: "Casa e decoração", eletronicos: "Eletrónicos", servicos: "Serviços" };
+  var linhas = [
+    "Olá! Quero os meus 5 vídeos de Natal na Vitrine48.",
+    "Loja: " + limpar(d.loja),
+    "Tipo de negócio: " + (tipoNome[d.tipo] || d.tipo),
+    "Produto: " + limpar(d.produto)
+  ];
+  if (limpar(d.preco)) linhas.push("Preço: " + formatPreco(d.preco));
+  if (limpar(d.dif)) linhas.push("O que distingue a loja: " + limpar(d.dif));
+  if (limpar(d.oferta)) linhas.push("Oferta: " + limpar(d.oferta));
+  linhas.push("Tom: " + d.tom);
+  linhas.push("Canal: " + (CANAL[d.canal] ? CANAL[d.canal].nome : d.canal));
+  linhas.push("Pode começar pela amostra grátis?");
+  return linhas.join("\n");
+}
+
+if (typeof module !== "undefined" && module.exports) {
+  module.exports = { gerarRoteiros: gerarRoteiros, roteiroParaTexto: roteiroParaTexto, resumoWhatsApp: resumoWhatsApp, fill: fill };
+}
+
+/* =========================================================
+   INTERFACE (só corre no browser)
+   ========================================================= */
+if (typeof document !== "undefined") {
+(function () {
+  var KEY = "v48_events";
+
+  function track(tipo) {
+    try {
+      var arr = JSON.parse(localStorage.getItem(KEY) || "[]");
+      if (!Array.isArray(arr)) arr = [];
+      arr.push({ tipo: tipo, ts: new Date().toISOString() });
+      localStorage.setItem(KEY, JSON.stringify(arr));
+    } catch (e) { /* armazenamento indisponível: ignora */ }
+  }
+
+  track("visita");
+
+  Array.prototype.forEach.call(document.querySelectorAll("[data-cta]"), function (a) {
+    a.addEventListener("click", function () { track("cta_click"); });
+  });
+
+  var form = document.getElementById("form");
+  var vazio = document.getElementById("vazio");
+  var saida = document.getElementById("saida");
+  var cartoes = document.getElementById("cartoes");
+  var statusEl = document.getElementById("status");
+  var atuais = [];
+  var dadosAtuais = null;
+  var timer;
+
+  function lerForm() {
+    var f = new FormData(form);
+    var o = {};
+    ["loja", "tipo", "produto", "preco", "dif", "oferta", "tom", "canal"].forEach(function (k) { o[k] = (f.get(k) || "").toString(); });
+    return o;
+  }
+
+  function aviso(msg) {
+    statusEl.textContent = msg;
+    clearTimeout(timer);
+    timer = setTimeout(function () { statusEl.textContent = ""; }, 3500);
+  }
+
+  function copiar(texto, okMsg) {
+    function fallback() {
+      var ta = document.createElement("textarea");
+      ta.value = texto; ta.setAttribute("readonly", ""); ta.style.position = "fixed"; ta.style.opacity = "0";
+      document.body.appendChild(ta); ta.select();
+      var ok = false;
+      try { ok = document.execCommand("copy"); } catch (e) {}
+      document.body.removeChild(ta);
+      aviso(ok ? okMsg : "Não foi possível copiar. Selecione o texto manualmente.");
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(texto).then(function () { aviso(okMsg); }, fallback);
+    } else { fallback(); }
+  }
+
+  function el(tag, cls, txt) {
+    var e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (txt != null) e.textContent = txt;
+    return e;
+  }
+
+  function bloco(cls, rotulo, texto, visual) {
+    var d = el("div", cls);
+    d.appendChild(el("b", null, rotulo));
+    d.appendChild(el("p", null, texto));
+    if (visual) d.appendChild(el("p", "vis", "Visual: " + visual));
+    return d;
+  }
+
+  function render(roteiros) {
+    cartoes.textContent = "";
+    roteiros.forEach(function (r, i) {
+      var art = el("article", "script");
+      var h = el("header");
+      var titulo = el("h3", null, (i + 1) + ". " + r.titulo);
+      var chips = el("div");
+      chips.appendChild(el("span", "chip", r.canal + " | " + r.duracao));
+      chips.appendChild(document.createTextNode(" "));
+      chips.appendChild(el("span", "chip ia", "FEITO COM IA"));
+      h.appendChild(titulo); h.appendChild(chips);
+      art.appendChild(h);
+
+      var hook = bloco("hook", "Gancho (" + r.gancho.tempo + ")", r.gancho.texto, r.gancho.visual);
+      art.appendChild(hook);
+      r.cenas.forEach(function (c, j) {
+        art.appendChild(bloco("scene", "Cena " + (j + 1) + " (" + c.tempo + ")", c.narracao, c.visual));
+      });
+      art.appendChild(bloco("cta", "CTA final (" + r.cta.tempo + ")", r.cta.texto));
+      var cap = el("div", "caption");
+      cap.appendChild(el("b", null, "Legenda sugerida"));
+      cap.appendChild(document.createTextNode(r.legenda));
+      art.appendChild(cap);
+      art.appendChild(el("p", "hint", "Estilo visual: " + r.estilo));
+
+      var btn = el("button", "btn small ghost", "Copiar guião");
+      btn.type = "button";
+      btn.style.marginTop = "12px";
+      btn.setAttribute("aria-label", "Copiar guião " + (i + 1) + ": " + r.titulo);
+      btn.addEventListener("click", function () { copiar(roteiroParaTexto(r, i + 1), "Guião " + (i + 1) + " copiado."); });
+      art.appendChild(btn);
+      cartoes.appendChild(art);
+    });
+  }
+
+  form.addEventListener("submit", function (ev) {
+    ev.preventDefault();
+    if (!form.checkValidity()) { form.reportValidity(); return; }
+    dadosAtuais = lerForm();
+    atuais = gerarRoteiros(dadosAtuais);
+    render(atuais);
+    vazio.hidden = true;
+    saida.hidden = false;
+    track("briefing_gerado");
+    aviso("5 guiões gerados.");
+    if (window.matchMedia && window.matchMedia("(max-width:979px)").matches) {
+      saida.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+  });
+
+  document.getElementById("btn-baixar").addEventListener("click", function () {
+    if (!atuais.length) return;
+    var cab = "VITRINE48 - BRIEFING E GUIÕES\nLoja: " + limpar(dadosAtuais.loja) + "\nGerado em: " + new Date().toLocaleDateString("pt-PT") + "\nTodos os vídeos levam o rótulo: Feito com IA.\n";
+    var corpo = atuais.map(function (r, i) { return roteiroParaTexto(r, i + 1); }).join("\n\n" + new Array(41).join("=") + "\n\n");
+    var blob = new Blob([cab + "\n" + new Array(41).join("=") + "\n\n" + corpo + "\n"], { type: "text/plain;charset=utf-8" });
+    var url = URL.createObjectURL(blob);
+    var a = document.createElement("a");
+    a.href = url; a.download = "vitrine48-guioes.txt";
+    document.body.appendChild(a); a.click(); document.body.removeChild(a);
+    setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
+    aviso("Ficheiro transferido.");
+  });
+
+  document.getElementById("btn-wa").addEventListener("click", function () {
+    if (!dadosAtuais) return;
+    track("whatsapp_click");
+    /* PLACEHOLDER: sem número de telefone de propósito. Quando o número da
+       Vitrine48 existir, trocar por https://wa.me/351NUMERO?text=... */
+    var url = "https://wa.me/?text=" + encodeURIComponent(resumoWhatsApp(dadosAtuais));
+    window.open(url, "_blank", "noopener");
+  });
+})();
+}
+</script>
+</body>
+</html>
