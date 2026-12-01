@@ -364,7 +364,7 @@ footer a{color:#f0b48f}
 
 <footer>
   <div class="wrap">
-    <p class="proto">Protótipo — pagamentos e envio ainda não ligados</p>
+    <p class="proto">Contacto: <a href="https://wa.me/351932425108">WhatsApp 932 425 108</a>. Pagamento combinado diretamente, após aprovação dos guiões.</p>
     <p>Vitrine48. Anúncios em vídeo feitos com IA, sempre rotulados.</p>
   </div>
 </footer>
@@ -892,9 +892,7 @@ if (typeof document !== "undefined") {
   document.getElementById("btn-wa").addEventListener("click", function () {
     if (!dadosAtuais) return;
     track("whatsapp_click");
-    /* PLACEHOLDER: sem número de telefone de propósito. Quando o número da
-       Vitrine48 existir, trocar por https://wa.me/351NUMERO?text=... */
-    var url = "https://wa.me/?text=" + encodeURIComponent(resumoWhatsApp(dadosAtuais));
+    var url = "https://wa.me/351932425108?text=" + encodeURIComponent(resumoWhatsApp(dadosAtuais));
     window.open(url, "_blank", "noopener");
   });
 })();
